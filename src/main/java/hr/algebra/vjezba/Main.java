@@ -26,9 +26,7 @@ public class Main {
 
         try {
             tx = session.beginTransaction();
-            Product p =
-                    new Product("Laptop",
-                            new BigDecimal("1500"));
+            Product p = new Product("Laptop",new BigDecimal("1500"));
             session.persist(p);
             tx.commit();
 
